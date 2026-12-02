@@ -2575,9 +2575,6 @@ const SendLater = {
         break;
       }
       case "logLink": {
-        let url = SLTools.translationURL(
-          await SLTools.userGuideLink("#support-send-later"),
-        );
         messenger.tabs.create({ url: "ui/log.html" });
         break;
       }
