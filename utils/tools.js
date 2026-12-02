@@ -2147,17 +2147,20 @@ var SLTools = {
   },
 
   translationURL(url) {
-    let locale = SLTools.i18n.getUILanguage();
-    if (locale.toLowerCase().startsWith("en")) {
-      return url;
-    } else {
-      let [all, before, host, after, anchor] =
-        /(.*\/\/)([^/]+)(.*?)(#.*)?$/.exec(url);
-      anchor = anchor || "";
-      host =
-        host.replaceAll("-", "--").replaceAll(".", "-") + ".translate.goog";
-      return `${before}${host}${after}?_x_tr_sl=en&_x_tr_tl=${locale}${anchor}`;
-    }
+    // This functionality is disabled as per
+    // https://github.com/Extended-Thunder/send-later/issues/807
+    return url;
+    // let locale = SLTools.i18n.getUILanguage();
+    // if (locale.toLowerCase().startsWith("en")) {
+    //   return url;
+    // } else {
+    //   let [all, before, host, after, anchor] =
+    //     /(.*\/\/)([^/]+)(.*?)(#.*)?$/.exec(url);
+    //   anchor = anchor || "";
+    //   host =
+    //     host.replaceAll("-", "--").replaceAll(".", "-") + ".translate.goog";
+    //   return `${before}${host}${after}?_x_tr_sl=en&_x_tr_tl=${locale}${anchor}`;
+    // }
   },
 
   telemetryNonce() {
