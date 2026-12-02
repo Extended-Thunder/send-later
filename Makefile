@@ -115,7 +115,7 @@ send_later_beta.xpi: send_later.xpi
 	cd tmp && zip -q -r ../$@.tmp *
 	mv $@.tmp $@
 
-clean:: ; rm -fr send_later_beta.xpi tmp
+clean:: ; rm -fr send_later_atn.xpi tmp
 
 send_later_atn.xpi: send_later.xpi
 	[ -n "$(MAX_GECKO_VERSION)" ]
