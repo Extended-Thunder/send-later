@@ -77,6 +77,8 @@ Thunderbird 149+: Restore the functionality of the "Bind Alt-Shift-Enter instead
 
 The add-on no longer automatically sends the release notes, user guide, or privacy policy to Google Translate when you view them from inside the add-on and your locale isn't English. This functionality was removed because it's a privacy problem to be sending stuff through Google Translate without people's consent, and because it turns out most people for whom English isn't their first language don't actually like it when people auto-translate stuff for them rather than letting them decide for themselves how to handle English content. I \[Jonathan Kamens writing\] was the original implementor of the automatic translation functionality. Knowing what I know now, I regret having implemented it, and I apologize to the people who were annoyed or harmed by it.
 
+Translations within the add-on have been updated.
+
 ## Release 10.7.x
 
 ### Regressions
