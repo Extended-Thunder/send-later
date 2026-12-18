@@ -13,7 +13,7 @@ layout: default
 
 ## Introduction
 
-The Send Later Thunderbird add-on allows you you to write an email message and
+The Send Later Thunderbird add-on allows you to write an email message and
 then tell Thunderbird when you want it to be sent. The message is saved into
 your Drafts folder, and delivered at approximately the specified time. The
 add-on is available for download from [addons.thunderbird.net][atn]. Important
@@ -80,7 +80,7 @@ to do so, at which point the install warning about full, unrestricted access
 will go away.
 
 Note that all add-ons published on addons.thunderbird.net are reviewed by the
-moderators the site before they are released to the public, to confirm that
+site moderators before they are released to the public, to confirm that
 there is no malicious or inappropriate functionality in them. You can therefore
 be confident that Send Later is safe to use, despite the somewhat alarming
 warning when you install it.
@@ -154,7 +154,7 @@ Here is what you can do from this dialog:
 
 Also, you can type Ctrl-Plus or Ctrl-Minus (or Command-Plus or
 Command-Minus) to zoom in or out, i.e., make the content of the dialog
-large or smaller, as needed to make it easier for you to use.
+larger or smaller, as needed to make it easier for you to use.
 
 ### Time-of-day and day-of-week restrictions
 
@@ -246,7 +246,7 @@ understand but doesn't,
 
 You can select one or more messages in a Drafts folder, right-click or
 ctrl-click on them to bring up the menu, and select "Send Later >
-Schedule messages(s)" from the menu to schedule all of them at once.
+Schedule message(s)" from the menu to schedule all of them at once.
 After clicking "Send at...", "Send Now", or "Put in Outbox" in the
 pop-up, Send Later will open all the messages one by one and process
 them as requested.
@@ -272,7 +272,7 @@ will only deliver scheduled messages that were created on that
 instance. If you want to reassign previously scheduled drafts from one
 Thunderbird instance to another, you can do that by selecting the
 messages, right-clicking or control-clicking on them to bring up the
-menu, and selecting "Send Later > Move scheduld messages(s) to this
+menu, and selecting "Send Later > Move scheduled message(s) to this
 Thunderbird".
 
 You probably want to make sure the email addresses in the From line of the messages you're claiming correspond to existing identities in your current Thunderbird instance, or strange things may happen when Send Later tries to deliver the messages. See [below](#matching-accounts) for more on this
@@ -319,7 +319,7 @@ Send Later at the specified number of minutes into the future.
 
 This essentially replicates the functionality provided by some email
 providers to allow you to cancel sending a message for a short period of
-time after it is sent. If you sent a message and then change your mind
+time after it is sent. If you send a message and then change your mind
 before the delay time has elapsed, you can simply find the message in
 your Drafts folder and either delete it (if you don't want it to be sent
 at all) or open it for editing, which automatically cancels the
@@ -350,7 +350,7 @@ scheduling it.
 
 ### Mark scheduled drafts as read
 
-By default when Send Later saves a scheduled messages into your Drafts
+By default when Send Later saves a scheduled message into your Drafts
 folder, it marks the message as "read" so that your Drafts folder
 doesn't show up in the folder list as having unread messages in it. If
 you prefer for scheduled Drafts to show up as "unread" to remind you
@@ -370,7 +370,7 @@ times of messages that have them is displayed when viewing a Drafts folder.
 
 **NOTE:** This is currently non-functional in Thunderbird 115 and newer because
 it is not currently possible for add-ons to add custom columns to the message
-list. We hope to add the custom column back when Thunderbird supprts it; in the
+list. We hope to add the custom column back when Thunderbird supports it; in the
 meantime, you can see a list of scheduled messages by clicking on the Send
 Later button in the main Thunderbird window.
 
@@ -479,7 +479,7 @@ store drafts in a folder other than the default "[Gmail]/Drafts".
 
 ### Detach scheduling popup from compose window
 
-If you find that the Send Later scheduling window disappears or flies off the screen immediately after it is opened, and the workarounds described in [this bug ticket](bug663) don't work for you, you can enable this preference to work around the problem by telling Send Later to detach the scheduling window from the button.
+If you find that the Send Later scheduling window disappears or flies off the screen immediately after it is opened, and the workarounds described in [this bug ticket][bug663] don't work for you, you can enable this preference to work around the problem by telling Send Later to detach the scheduling window from the button.
 
 (This preference is only visible in Thunderbird 128 and newer. The scheduling window is always detached from the button in older versions of Thunderbird.)
 
@@ -635,7 +635,7 @@ The following functional preferences are available only in the configuration edi
   disabled this alert by unchecking the box in the pop-up and you want to turn
   it back on, change this from `false` to `true`.
 - **showSendNowAlert** controls whether to display the confirmation pop-up when
-  you click the "Swnd Now" button in the scheduling pop-up. If you disabled
+  you click the "Send Now" button in the scheduling pop-up. If you disabled
   this alert by unchecking the box in the pop-up and you want to turn it back
   on, change this from `false` to `true`.
 - **showSkipAlert** controls whether to display the confirmation pop-up when
@@ -764,7 +764,7 @@ Some things to keep in mind:
 
 [icloud1]: https://www.macworld.com/article/2029570/silent-email-filtering-makes-icloud-an-unreliable-option.html
 [icloud2]: https://discussions.apple.com/thread/3153039
-[icloud3]: https://www.cultofmac.com/103703/apple-may-be-invisibly-filtering-your-outgoing-mobileme-email-exclusive/103703/)
+[icloud3]: https://www.cultofmac.com/103703/apple-may-be-invisibly-filtering-your-outgoing-mobileme-email-exclusive/103703/
 [mark]: https://bugzilla.mozilla.org/show_bug.cgi?id=1881929
 
 <a name="missing-column"></a>
@@ -932,7 +932,7 @@ messages that you have configured to store local copies; you have many
 messages across your entire account and you have the global search
 feature enabled, since that means the global search index file will
 itself be very large; you have folders that haven't been compacted in a
-very long time so they have a lot of wasted space in them their local
+very long time so they have a lot of wasted space in their local
 storage files; you have an old Thunderbird profile which as a result has
 index files that have a lot of wasted space in them. Given these
 possibilities, here are some ideas that might help reduce the size of
@@ -942,7 +942,7 @@ the files in your profile and thereby reduce the duration of hangs:
     don't access that often and don't need to be able to full-text
     search;
 -   split up very large folders into multiple folders containing fewer
-    messages (as I rule, I personally try not to let folders grow above
+    messages (as a rule, I personally try not to let folders grow above
     200MB; I find the
     [ShowFolderSize extension](https://freeshell.de/~kaosmos/index-en.html#foldersize)
     particularly useful for this);
@@ -963,7 +963,7 @@ Another option, which we list separately from the bulleted list above
 because it is still in the experimental phase (at least as of when this
 paragraph was written in September 2016), is to
 [switch to Maildir storage](https://wiki.mozilla.org/Thunderbird/Maildir),
-which stores each incoming messages in a separate file. Be careful about this,
+which stores each incoming message in a separate file. Be careful about this,
 however, because although it mostly works, as I just noted it isn't yet
 fully supported.
 
@@ -1025,7 +1025,7 @@ You should:
 
 1.  Check your Outbox (under Local Folders) to see if there is a
     scheduled message stuck there waiting to be sent. If so, and the
-    message looks complete, run run File \> Send Unsent Messages to send
+    message looks complete, run File \> Send Unsent Messages to send
     it. If the message looks incomplete, delete it.
 2.  If there was no message in your Outbox, or if it was incomplete and
     you deleted it, then you're probably fine. Skip to step 4.
@@ -1190,7 +1190,7 @@ language and region setting in your operating system.
 
 You can hit `Ctrl-1`, `Ctrl-2`, or `Ctrl-3` in the scheduler pop-up to activate
 the first, second or third preset key, respectively. Pressing the `Esc` key in
-the pop-up to cancels scheduling and returns to editing the message. You can hit
+the pop-up cancels scheduling and returns to editing the message. You can hit
 `Enter` from anywhere in the pop-up to send the message at the specified time,
 i.e., hitting Enter is equivalent to clicking the "Send Later at \[specified
 time\]" button. You can hit `Alt-Shift-N` in the pop-up (or the equivalent in
@@ -1262,7 +1262,7 @@ Here are some things to keep in mind about recurring messages:
 -   Similarly, if you schedule a yearly message on February 29, then
     it'll be delivered on March 1 in non-leap years.
 -   If several scheduled send times for a message pass without
-    Thunderbird being running, then the next time you run Thunderbird,
+    Thunderbird running, then the next time you run Thunderbird,
     it'll only send the messages once for that interval. For example, if
     you have a daily message scheduled, and you leave Thunderbird shut
     down for a week, then when you start it up, it'll only send one copy
@@ -1276,7 +1276,7 @@ restrictions on the time of day and day of week when the message is
 delivered. By default, these restrictions are enforced when each
 recurring instance of the message is scheduled but *not* when it is
 delivered, so if a message is delivered late because Thunderbird wasn't
-running or your computer was asleep at the messages scheduled time, then
+running or your computer was asleep at the message's scheduled time, then
 the message will be sent immediately when Thunderbird wakes up even if
 the current time falls outside the time or weekday restrictions. If you
 would like these restrictions to be enforced at delivery time as well,
@@ -1322,7 +1322,7 @@ fetched from, and the outbound server, an SMTP server, through which the
 messages you compose are delivered.
 
 Microsoft Exchange does support IMAP and SMTP, so if the administrator
-or your Exchange server has enabled them, you could configure
+of your Exchange server has enabled them, you could configure
 Thunderbird to treat your Exchange server as a normal internet email
 account and not use Owl. However, you may need to use Owl if your
 administrator has not enabled IMAP and SMTP, or you want to take
@@ -1332,7 +1332,7 @@ integration.
 The code for the Thunderbird message compose window knows how to send
 messages via Owl, so when you compose a message interactively and click
 the Send button it is sent successfully. However, the code that delivers
-message via the Thunderbird Outbox code does *not* know how to send
+messages via the Thunderbird Outbox code does *not* know how to send
 messages via Owl, so when an Owl message is put into your Outbox and
 then Thunderbird tries to deliver it, it doesn't work. Unfortunately,
 Send Later uses the Outbox to deliver messages.
@@ -1347,7 +1347,7 @@ aware of.
 
 **IMPORTANT:** Because email messages sent interactively through Owl go
 directly through Exchange while messages sent through Send Later go
-through SMTP, the headers of the two messages will be different an an
+through SMTP, the headers of the two messages will be different and an
 astute observer will be able to figure out through deductive reasoning
 and a careful examination of the headers that the message was sent by
 Send Later, i.e., that it was not written at the time it was sent.
@@ -1519,7 +1519,7 @@ Send Later dialog, are as follows:
     the month. For example, "monthly 1 3" means to send the message on
     the third Monday of every month.
 -   "`yearly *month day*`" -- Send the message on the specified day of
-    every month (0 = January -- 11 = December). For example, "`yearly 10 5`"
+    every year (0 = January -- 11 = December). For example, "`yearly 10 5`"
     means November 5 of every year.
 
 In addition, after one of the primary recurrence specifications shown
@@ -1529,7 +1529,7 @@ specification string:
 -   "` / *number*`" (that's a space, then a slash, then another space,
     then a number --- the syntax is important!) to indicate every *number*
     minutes, e.g., "`minutely / 20`" means every 20 minutes;
--   "` between YYMM YYMM`" to indicate a time restriction; and
+-   "` between HHMM HHMM`" to indicate a time restriction; and
 -   "` on d1 d2 ...`" to indicate a day-of-week restriction, where "`d1 d2 ...`" is
     a list of space-separated day numbers, with the numbering starting with 0
     for Sunday.
@@ -1608,7 +1608,7 @@ as the client.
 If you notice that the server isn't seeing new drafts saved into your
 Drafts folder on the client, then you may need to set the
 `autoUpdateDraftsFolders` preference to true as described
-[above](#server-side). Also, _make sure you don't have the Drafts
+[above](#config-editor). Also, _make sure you don't have the Drafts
 folder open in a tab on the server,_ because Thunderbird may not
 update the folder if you're currently viewing it.
 
@@ -1677,7 +1677,7 @@ Important notes:
 
 ### Send Later causes Thunderbird to run slowly
 
-Because Thunderbird currently doesn't store enough metadata about messages, Send Later needs to read all of your drafts in full on a regular basis. This is relatively fast when you are keeping copies of your drafts synchronize to your local disk, but it can be very slow indeed, and impact Thunderbird's performance, when you have a large number of drafts and/or large drafts that aren't synchronized.
+Because Thunderbird currently doesn't store enough metadata about messages, Send Later needs to read all of your drafts in full on a regular basis. This is relatively fast when you are keeping copies of your drafts synchronized to your local disk, but it can be very slow indeed, and impact Thunderbird's performance, when you have a large number of drafts and/or large drafts that aren't synchronized.
 
 Note that this also consumes network bandwidth on an ongoing basis, so this could cause the other things you're doing on your computer that use the network to be slower, or it could cost you money if your network traffic is metered.
 
@@ -1717,7 +1717,7 @@ As documented [above](#running), Send Later can't deliver messages unless your c
 
 #### Are there messages stuck in your Outbox?
 
-Bad messages suck in your Outbox, as described [above](#bad-unsent), can cause other messages not to send. Check that first.
+Bad messages stuck in your Outbox, as described [above](#bad-unsent), can cause other messages not to send. Check that first.
 
 #### Are you using the add-on correctly?
 
@@ -1737,7 +1737,7 @@ command. If that's not the problem, then read on.
 Another common mistake when using the add-on is clicking on the "Put in Outbox"
 button rather than the "Send at ..." button.
 
-If you instead click the 'Put in Outbox" button below it, then you're not
+If you instead click the "Put in Outbox" button below it, then you're not
 scheduling the message for later delivery, you're putting it directly into the
 Outbox to be sent the next time you do `File > Send Unsent Messages` or the
 next time Send Later delivers a separate scheduled message, since every time
@@ -1756,9 +1756,9 @@ If not, then proceed with the following troubleshooting steps.
 First, rule out a bad mail account. If you have a mail account
 configured that Thunderbird can't connect to, e.g., because the
 server is offline or because your account on that server is no longer
-valid, then that can significantly delivery by Send Later and possibly
+valid, then that can significantly delay delivery by Send Later and possibly
 block it entirely. This could be the problem if messages are not
-moving form your Drafts folder into yor Outbox at their scheduled
+moving from your Drafts folder into your Outbox at their scheduled
 delivery times. See [above](#active-accounts) for how to address this.
 
 Second, make sure you're not scheduling messages that are too large, as described [above](#big-messages).
@@ -1909,7 +1909,7 @@ Thunderbird may start malfunctioning. The two surefire signs of this
 are, (a) Send Later is able to copy messages into your Outbox for
 delivery, but once they're there, Thunderbird fails to deliver them, and
 (b) when there are messages in your Outbox, the `File > Send Unsent Messages`
-command doesn't work, or is greyed out and can't even be selected. If you this
+command doesn't work, or is greyed out and can't even be selected. If you think
 you may be running into this problem, you should run the Windows Disk Cleanup
 utility and tell it to clean up temporary files.
 
@@ -2031,8 +2031,8 @@ Everything you need to know is explained
 
 I am happy to help you out if you encounter any problems with Crowdin or
 have any questions, and the wonderful team of current translators are
-available to help as well. If you are interested in translating the add
-on into your language, feel free to either [start a discussion about it](#help),
+available to help as well. If you are interested in translating the add-on
+into your language, feel free to either [start a discussion about it](#help),
 or just jump right in on Crowdin. Thanks!
 
 ### Hacking
@@ -2138,7 +2138,7 @@ which you may find useful:
     on what folder they are in (e.g., you might want to automatically
     show images for messages in your inbox, but not your Spam folder).
 -   "[ToggleReplied][ToggleReplied]"
-    lets you to toggle on and off the "Forwarded", "Replied", and
+    lets you toggle on and off the "Forwarded", "Replied", and
     "Redirected" flags on existing email messages. This add-on was
     originally written by Christian Eyrich. He is no longer maintaining
     it, so I've released an updated version of it which is compatible
